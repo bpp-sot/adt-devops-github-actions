@@ -45,7 +45,7 @@ The reflection prompts at each stage are not optional extras — they are direct
 | Basic command-line familiarity | `cd`, `ls`, `git add/commit/push` |
 | A text editor | VS Code recommended |
 
-No prior DevOps experience is assumed. If you are unsure about any Git concepts, revisit your Topic 1 materials before starting.
+No prior DevOps experience is assumed. 
 
 ---
 
